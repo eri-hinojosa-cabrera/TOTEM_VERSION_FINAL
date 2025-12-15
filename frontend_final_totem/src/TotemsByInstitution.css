@@ -1,0 +1,548 @@
+/* ============================================
+   ESTILOS GENERALES Y CONTENEDOR
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   BARRA SUPERIOR
+   ============================================ */
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.time-section {
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.time {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.date {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+.economy-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.economy-icon {
+  font-size: 28px;
+}
+
+.economy-info {
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.economy-label {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+.economy-text {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.weather-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+
+.weather-icon {
+  font-size: 36px;
+}
+
+.weather-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.temperature {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.condition {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+
+.main-content {
+  padding: 30px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   HEADER DEL TÓTEM
+   ============================================ */
+
+.header-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 40px;
+  background: #3498db;
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.back-icon {
+  cursor: pointer;
+  transition: transform 0.2s;
+  padding: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.back-icon:hover {
+  transform: translateX(-5px);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.title-wrapper {
+  flex: 1;
+  margin: 0 30px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 15px;
+}
+
+.totem-info {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  backdrop-filter: blur(5px);
+}
+
+.menu-icon {
+  cursor: pointer;
+  transition: transform 0.2s;
+  padding: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.menu-icon:hover {
+  transform: rotate(90deg);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ============================================
+   DETALLES DEL TÓTEM
+   ============================================ */
+
+.totem-details {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.detail-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.detail-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.detail-icon {
+  font-size: 32px;
+}
+
+.detail-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+/* ============================================
+   DESCRIPCIÓN
+   ============================================ */
+
+.description-box {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.description-title {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.description-text {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.8;
+}
+
+/* ============================================
+   DISPLAY DE INFORMACIÓN Y MULTIMEDIA
+   ============================================ */
+
+.info-display {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.multimedia-container {
+  position: relative;
+  width: 100%;
+}
+
+.media-item {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.media-wrapper {
+  width: 100%;
+  background: #f5f5f5;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.media-video,
+.media-image,
+.media-pdf,
+.media-audio {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.media-video,
+.media-pdf {
+  height: 500px;
+}
+
+.media-image {
+  max-height: 600px;
+  object-fit: contain;
+}
+
+.media-audio {
+  width: 100%;
+}
+
+.media-title {
+  font-size: 20px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.media-description {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 32px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.nav-button:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.nav-left {
+  left: -25px;
+}
+
+.nav-right {
+  right: -25px;
+}
+
+.totem-counter {
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.no-media-box {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 15px;
+  padding: 60px;
+  text-align: center;
+}
+
+.no-media-text {
+  font-size: 20px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+
+.btn-back-to-institutions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-back-to-institutions:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* ============================================
+   ESTADOS DE CARGA Y ERROR
+   ============================================ */
+
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 6px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  color: white;
+  font-size: 18px;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.loading-multimedia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.loading-multimedia .spinner {
+  border-color: rgba(102, 126, 234, 0.3);
+  border-top-color: #667eea;
+}
+
+.loading-multimedia .loading-text {
+  color: #333;
+}
+
+.error-box {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.error-text {
+  font-size: 20px;
+  color: #e74c3c;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .header-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .title-wrapper {
+    margin: 20px 0;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .totem-details {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-button {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+
+  .nav-left {
+    left: 10px;
+  }
+
+  .nav-right {
+    right: 10px;
+  }
+  /* Ocultar botones de navegación de multimedia */
+.nav-button,
+.nav-left,
+.nav-right {
+  display: none !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+.btn-back-to-institutions {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+/* ============================================
+   CHAT FIJO - SIEMPRE VISIBLE
+   ============================================ */
+
+@media (max-width: 768px) {
+  /* En móvil el chat ocupa más espacio pero sigue visible */
+  .chat-minimized-container {
+    width: 90% !important;
+    right: 5% !important;
+    bottom: 10px !important;
+  }
+}
+}
